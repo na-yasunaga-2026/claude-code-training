@@ -1,6 +1,9 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --color-primary: #0f2c5c;
+  --color-primary-light: #1a4a8a;
+  --color-accent: #2d6bbd;
 }
 
 @media (prefers-color-scheme: dark) {

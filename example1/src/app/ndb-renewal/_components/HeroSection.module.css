@@ -1,0 +1,71 @@
+.hero {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 60%, var(--color-accent) 100%);
+  color: #fff;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heading {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.subCopy {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.9;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.ctas {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: #fff;
+  color: var(--color-primary);
+  font-weight: 700;
+  border-radius: 4px;
+  transition: opacity 0.2s;
+}
+
+.primaryBtn:hover {
+  opacity: 0.85;
+}
+
+.primaryBtn:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.secondaryBtn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: transparent;
+  color: #fff;
+  font-weight: 700;
+  border: 2px solid #fff;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.secondaryBtn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.secondaryBtn:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}

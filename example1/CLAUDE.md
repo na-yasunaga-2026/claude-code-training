@@ -71,6 +71,24 @@ npm run test:coverage     # カバレッジ計測
 - happy-dom環境でブラウザAPIをシミュレート
 - カバレッジは `@vitest/coverage-v8` で計測
 
+## UI実装時のアクセシビリティチェックリスト
+
+UIページを実装・レビューする際に確認する。
+
+- `<html lang>` が正しい言語コード（日本語ページは `lang="ja"`）
+- `<header>` `<main>` `<footer>` `<nav>` `<section>` によるセマンティックHTML
+- h1 → h2 → h3 の見出し階層が自然か
+- `target="_blank"` 外部リンクに `aria-label` で「（新しいタブで開きます）」を補足
+- CTAリンク・ボタンに `:focus-visible` スタイルを明示
+- 装飾目的の絵文字・記号に `aria-hidden="true"`
+- URL遷移は `<a>`、ページ内操作は `<button>` で使い分ける
+
+## UIコンポーネントのテスト方針
+
+- ユーザーから見える**文言**（見出し・ボタンラベル）と**導線**（リンクの存在）を検証する
+- 内部実装（className・state の値）はテストしない
+- セレクターは `getByRole` / `getByText` を優先する
+
 ## 出力言語
 
 **日本語で出力すること** - すべての説明・コメント・提案は日本語で記述
